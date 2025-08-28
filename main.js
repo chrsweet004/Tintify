@@ -1,30 +1,57 @@
-// Select all buttons
-const buttons = document.querySelectorAll('button');
-const tester = document.querySelector('.tester')
+const presetButtons = document.querySelectorAll('.color-option');
+const bgPicker = document.querySelector('.bgColorPicker');
+const textPicker = document.querySelector('.textColorPicker');
+const applyButton = document.querySelector('.apply-btn');
+const resetBtn = document.querySelector('.reset-btn');
 
-buttons.forEach(button => {
+// Preset buttons
+presetButtons.forEach(button => {
   button.addEventListener('click', () => {
-    const bgColor = button.getAttribute('data-bg');
-    const textColor = button.getAttribute('data-text');
+    const bg = button.getAttribute('data-bg');
+    const text = button.getAttribute('data-text');
 
-        // Change tester div colors
-        // tester.style.color = textColor;
-        // tester.style.backgroundColor = bgColor;
-
-    // Get the current active tab
     chrome.tabs.query({ active: true, currentWindow: true }, (tabs) => {
-      // Inject script into the page to change colors
       chrome.scripting.executeScript({
         target: { tabId: tabs[0].id },
         func: (bg, text) => {
           document.body.style.backgroundColor = bg;
           document.body.style.color = text;
-
-          // Optional: change all link colors for readability
-          document.querySelectorAll('a').forEach(a => a.style.color = text);
+        document.querySelectorAll('a, li, p, span, small').forEach(el => el.style.color = text);
         },
-        args: [bgColor, textColor]
+        args: [bg, text]
       });
+    });
+  });
+});
+
+// Apply button
+applyButton.addEventListener('click', () => {
+  const bg = bgPicker.value;
+  const text = textPicker.value;
+
+  chrome.tabs.query({ active: true, currentWindow: true }, (tabs) => {
+    chrome.scripting.executeScript({
+      target: { tabId: tabs[0].id },
+      func: (bg, text) => {
+        document.body.style.backgroundColor = bg;
+        document.body.style.color = text;
+        document.querySelectorAll('a, li, p, span, small').forEach(el => el.style.color = text);
+      },
+      args: [bg, text]
+    });
+  });
+});
+
+// Reset button
+resetBtn.addEventListener('click', () => {
+  chrome.tabs.query({ active: true, currentWindow: true }, (tabs) => {
+    chrome.scripting.executeScript({
+      target: { tabId: tabs[0].id },
+      func: () => {
+        document.body.style.backgroundColor = '';
+        document.body.style.color = '';
+        document.querySelectorAll('a, li, p, span, small').forEach(el => el.style.color = '');
+        }
     });
   });
 });

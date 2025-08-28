@@ -5,6 +5,10 @@
   "description": "Change background and text colors on any page",
   "permissions": ["activeTab", "scripting"],
   "action": {
-    "default_popup": "index.html"
+    "default_popup": "index.html",
+    "default_icon": "Tintify Logo 2.png"
+  },
+  "icons": {
+    "128": "Tintify Logo 2.png"
   }
 }

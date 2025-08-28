@@ -6,18 +6,29 @@
   <meta name="description" content="Page description here" />
   <title>Tintify</title>
   <link rel="stylesheet" href="index.css"/>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Bebas+Neue&display=swap');
+</style>
 </head>
 <body>
     <!-- <div class="tester">This is tester text!</div> -->
     <div class="colors-container">
-        <button class="color-option classic-blue" data-bg="#0D3B66" data-text="#FAF0CA"> Classic-Blue</button>
-        <button class="color-option calm-teal" data-bg="#008080" data-text="#E0F7FA">Calm-Teal</button>
-        <button class="color-option elegant-gray" data-bg="#2C2C2C" data-text="#F5F5F5">Elegant-Gray</button>
-        <button class="color-option vibrant-orange" data-bg="#FF6F3C" data-text="#FFFFFF">Vibrant-Orange</button>
-        <button class="color-option mint-charcoal" data-bg="#CFF#E5" data-text="#333333">Mint-Charcoal</button>
-        <button class="color-option deep-purple" data-bg="#4B0082" data-text="#E6E6FA">Deep-Purple</button>
-        <button class="color-option sunset-gradient" data-bg="#FF5E5B" data-text="#FFD700">Sunset-Gradient</button>
-        <button class="color-option soft-dark-mode" data-bg="#1E1E2F" data-text="#F8F8F2">Soft-Dark-Mode</button>       
+        <button class="color-option classic-blue" data-bg="#0D3B66" data-text="#FAF0CA"> Classic Blue</button>
+        <button class="color-option calm-teal" data-bg="#008080" data-text="#E0F7FA">Calm Teal</button>
+        <button class="color-option elegant-gray" data-bg="#2C2C2C" data-text="#F5F5F5">Elegant Gray</button>
+        <button class="color-option vibrant-orange" data-bg="#FF6F3C" data-text="#FFFFFF">Vibrant Orange</button>
+        <button class="color-option mint-charcoal" data-bg="#CFFFE5" data-text="#333333">Mint Charcoal</button>
+        <button class="color-option deep-purple" data-bg="#4B0082" data-text="#E6E6FA">Deep Purple</button>
+        <button class="color-option sunset-gradient" data-bg="#FF5E5B" data-text="#FFD700">Sunset Gradient</button>
+        <button class="color-option soft-dark-mode" data-bg="#1E1E2F" data-text="#F8F8F2">Soft Dark Mode</button>       
+    </div>
+    <div class="color-picker-container">
+        <label class="colorPicker">Background Color:<input type="color" class="bgColorPicker" value="#ffffff"></label>
+        <label class="colorPicker">Text Color:<input type="color" class="textColorPicker" value="#000000"></label>
+    </div>
+    <div class="apply-reset-container">
+        <button class="apply-btn apply-reset">Apply</button>
+        <button class="reset-btn apply-reset" >Reset Default</button>       
     </div>
 <script src="main.js"></script>
 </body>
