@@ -1,0 +1,82 @@
+*{
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    align-items: center;
+    justify-items: center;
+}
+
+body {
+max-width: 200px;
+max-height: 400px;
+align-items: center;
+justify-items: center;
+}
+
+.colors-container{
+    max-width: 200px;
+    max-height: 400px;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+}
+
+.color-option{
+    width: 100px;
+    height: 100px;
+    border: 1px solid black;
+    border-radius: 10px;
+}
+
+.classic-blue{
+   background-color: #0D3B66;
+   color: #FAF0CA;
+}
+
+.calm-teal{
+    background-color: #008080;
+    color: #E0F7FA;
+}
+
+.elegant-gray{
+    background-color: #2C2C2C;
+    color: #F5F5F5;
+}
+
+.vibrant-orange{
+    background-color: #FF6F3C;
+    color: #FFFFFF;
+}
+
+.mint-charcoal{
+    background-color: #CFFFE5;
+    color: #333333;
+}
+
+.deep-purple{
+    background-color: #4B0082;
+    color: #E6E6FA;
+}
+
+.sunset-gradient{
+    background-color: #FF5E5B;
+    color: #FFD700;
+}
+
+.soft-dark-mode{
+    background-color: #1E1E2F;
+    color: #F8F8F2;
+}
+
+.tester {
+    width: 100%;
+    padding: 20px;
+    text-align: center;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    background-color: white;
+    color: black;
+    font-weight: bold;
+}

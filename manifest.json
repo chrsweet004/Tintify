@@ -1,0 +1,10 @@
+{
+  "manifest_version": 3,
+  "name": "Tintify",
+  "version": "1.0",
+  "description": "Change background and text colors on any page",
+  "permissions": ["activeTab", "scripting"],
+  "action": {
+    "default_popup": "index.html"
+  }
+}
